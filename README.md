@@ -1,5 +1,16 @@
 # Codemate
 
+## Testing Credentials
+
+The following demo accounts are available for reviewers to test the application.
+
+| Username | Password |
+|---|---|
+| `user1` | `user17788@` |
+| `user2` | `user27788@` |
+
+**Note:** These are dedicated test accounts provided for review purposes.
+
 ![Codemate](frontend/public/home.png)
 
 A place to find someone to code with.
@@ -15,6 +26,8 @@ Codemate is a developer matching app where you can meet other developers, connec
 - A dashboard to manage your experience
 
 I'm still working on it, so some parts may change as the project grows.
+
+
 
 ##How it works
 -Users can create an account setup their dev profile and find other devs to connect with, we call them mates.Once matched they can start a random video call and collab while discussing their common language and start working on a challange or project on the platform.
